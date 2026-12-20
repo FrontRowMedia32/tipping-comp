@@ -22,7 +22,7 @@ data feeds, tips lock at each game's kickoff, and leaderboards update when resul
 ## 2. How the sites get updates
 
 - Sites update from the **`main` branch** using the bundled Plugin Update Checker
-  (`vendor/plugin-update-checker`, YahnisElsts v5.7). When `main` has a higher version number than the
+  (`vendor/plugin-update-checker`, YahnisElsts v6.0). When `main` has a higher version number than the
   installed one, WordPress shows "update available"; sites with **Enable auto-updates** turned on install it
   within about 12 hours.
 - GitHub **releases and tags can't be created** from Claude's environment (HTTP 403), which is why updates
