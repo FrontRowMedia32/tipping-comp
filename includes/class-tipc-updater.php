@@ -42,9 +42,9 @@ class TIPC_Updater {
 		if ( '' === $repo || null !== self::$checker ) {
 			return; // Not configured, or already set up (the library allows one per plugin).
 		}
-		require_once TIPC_DIR . 'vendor/plugin-update-checker/load-v5p7.php';
+		require_once TIPC_DIR . 'vendor/plugin-update-checker/load-v6p0.php';
 
-		$checker = \YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker(
+		$checker = \YahnisElsts\PluginUpdateChecker\v6\PucFactory::buildUpdateChecker(
 			'https://github.com/' . $repo . '/',
 			TIPC_FILE,
 			'tipping-comp'
